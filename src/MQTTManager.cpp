@@ -83,12 +83,19 @@ void configurarMQTT()
 
     if (USAR_AWS_IOT)
     {
-        // TODO IMPLEMENTAR CONEXÃO AWS
+        debugInfo("Modo selecionado: AWS IoT Core");
+        debugInfo("Configurando certificados AWS IoT Core");
+        WifiClienteSecure.setCACert(AWS_CERT_CA);
+        WifiClienteSecure.setCertificate(AWS_CERT_CRT);
+        WifiClienteSecure.setPrivateKey(AWS_CERT_PRIVATE);
+
+        MqttClient.setClient(WifiClienteSecure);
+        MqttClient.setServer(AWS_IOT_ENDPOINT, AWS_IOT_PORT);
+        debugInfo("Endpoint AWS IoT: " + String(AWS_IOT_ENDPOINT));
+        debugInfo("Porta AWS Iot: " + String(AWS_IOT_PORT));
     }
     else if (MQTT_USAR_TLS)
     {
-        // TODO IMPLEMENTAR CONEXÁO COM CERTIFICADO
-
         debugInfo("Modo selecionado: MQTT com TLS");
 
         if (strlen(MQTT_CERTIFICADO_CA) > 100)
@@ -139,7 +146,7 @@ void conectarMQTT()
 
         if (USAR_AWS_IOT)
         {
-            // TODO Implementar futuramente
+            conectado = MqttClient.connect(AWS_IOT_CLIENT_ID);
         }
         else
         {
