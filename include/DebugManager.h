@@ -9,11 +9,11 @@
 
 void configurarDebug();
 
-void debugErro(const String& mensagem);
-void debugInfo(const String& mensagem);
+void debugErro(const String &mensagem);
+void debugInfo(const String &mensagem);
 
-void debugErroSemLinha(const String& mensagem);
-void debugInfoSemLinha(const String& mensagem);
+void debugErroSemLinha(const String &mensagem);
+void debugInfoSemLinha(const String &mensagem);
 
 int obterNivelDebugAtual();
 

@@ -51,10 +51,9 @@ oyi3B43njTOQ5yOf+1CceWxG1bQVs5ZufpsMljq4Ui0/1lvh+wjChP4kqKOJ2qxq
 mRGunUHBcnWEvgJBQl9nJEiU0Zsnvgc/ubhPgXRR4Xq37Z0j4r7g1SgEEzwxA57d
 emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
 -----END CERTIFICATE-----
-)EOF"; // R indica raw string 
+)EOF";                           // R indica raw string
 const char *TOPICOS_PUBLICAR[] = {
-    "sistema/estado"
-};
+    "sistema/estado"};
 const int TOTAL_TOPICOS_PUBLICAR = 1;
 const char *TOPICOS_RECEBER[] = {};
 const int TOTAL_TOPICOS_RECEBER = 0;

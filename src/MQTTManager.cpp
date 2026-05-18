@@ -101,7 +101,7 @@ void configurarMQTT()
             debugErro("Certificado CA não foi configurado. Usando setInsecure apenas para testes.");
             WifiClienteSecure.setInsecure();
         }
-        
+
         MqttClient.setClient(WifiClienteSecure);
         MqttClient.setServer(MQTT_BROKER, MQTT_PORTA);
 

@@ -58,17 +58,17 @@ void configurarDebug()
     {
         debugInfoSemLinha("");
     }
-     
+
     debugInfo("=======================================");
     debugInfo(" ESP32 Iniciado");
     debugInfo(" Sistema de debug ativo");
     if (nivelDebugAtual == DEBUG_ERRO)
     {
-    debugInfo(" Debug iniciado em modo apenas erro");
+        debugInfo(" Debug iniciado em modo apenas erro");
     }
     else
     {
-    debugInfo(" Debug iniciado em modo completo");
+        debugInfo(" Debug iniciado em modo completo");
     }
     debugInfo("=======================================");
 }

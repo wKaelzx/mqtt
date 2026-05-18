@@ -23,7 +23,7 @@ extern const char MQTT_CERTIFICADO_CA[];
 extern const char *TOPICOS_PUBLICAR[];
 extern const int TOTAL_TOPICOS_PUBLICAR;
 extern const char *TOPICOS_RECEBER[];
-extern const int TOTAL_TOPICOS_RECEBER ;
+extern const int TOTAL_TOPICOS_RECEBER;
 
 //================================================================
 //                          DEBUG
